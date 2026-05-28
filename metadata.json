@@ -1,0 +1,6 @@
+{
+  "name": "MRZ Charity",
+  "description": "A highly polished, premium Yellow and Black Liquid Glass themed charity landing page for MRZ Jasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
